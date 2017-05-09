@@ -1,6 +1,11 @@
-When opening a file that has an audio stream it will plot the waveform and automatically annotate the stream for the following classes using a model trained on the following classes:
+The module when used to open a file that includes an audio stream will plot its waveform and automatically annotate it with the following events:
  * Activity
  * Speech 
  * Music
 
-The models were trained with the use of pyAudioAnalysis(https://github.com/tyiannak/pyAudioAnalysis) python module.
+The automatic annotation is done by using an svm model trained with the pyAudioAnalysis (https://github.com/tyiannak/pyAudioAnalysis) python module.
+
+Features:
+* Segment Annotation
+* Playback of specific segments
+* Import/Export annotations in csv format
